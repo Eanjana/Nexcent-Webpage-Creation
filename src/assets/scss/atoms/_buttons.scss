@@ -1,0 +1,19 @@
+//nav buttons
+.custom-link{
+    color: $primary-text;
+    padding: 0px 20px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    width: 77px;
+    height: $space-xl;
+}
+
+.custom-success{
+    background-color: $primary-text;
+    border: none;
+    width: 91px;
+    height: $space-xl;
+    border-radius: 6px;
+    padding: 0px 20px;
+}

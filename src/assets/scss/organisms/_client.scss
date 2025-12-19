@@ -1,0 +1,29 @@
+.hero-client{
+    padding: 4rem 5rem;
+    @include content-center;
+
+    &__text{
+        margin-bottom: 2rem;
+        width: 1110px;
+        height: 76px;
+
+        &--head{
+            font-weight: 600;
+            font-size: 36px;
+            line-height: 44px;
+            color: $hero-D_Gray;
+        }
+        &--para{
+            color: $hero-text-para;
+            line-height: 24px;
+        }
+    }
+    &__icons{
+      height: 98px;
+      @include flex;
+      gap: 10rem;
+    }
+    &__icons-icon{
+        @include hover-lift;
+    }
+}

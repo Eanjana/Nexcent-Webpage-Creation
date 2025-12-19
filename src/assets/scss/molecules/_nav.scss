@@ -1,0 +1,19 @@
+.navbar.custom-navbar {
+  background-color: $bg-nav;
+  padding: 35px 105px;
+
+  @media (max-width: 991px) {
+    padding: 20px 24px;
+  }
+}
+
+//nav links
+.custom-text {
+  color: $text-link;
+  font-size: $space-md;
+  line-height: $space-lg;
+
+  &--bold {
+    font-weight: 500;
+  }
+}

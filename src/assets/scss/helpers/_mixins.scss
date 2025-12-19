@@ -1,0 +1,58 @@
+// Responsive
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+//button
+
+@mixin button {
+  width: 128px;
+  height: 52px;
+  border-radius: 4px;
+  border: none;
+  background-color: $primary-text;
+  color: white;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+//content center
+
+@mixin content-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+//flex
+
+@mixin flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+
+// Hover lift
+@mixin hover-lift {
+  transition: transform 0.3s ease;
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+//hover theme change btn
+
+@mixin hover-themeChange {
+  &:hover {
+    background-color: lighten($primary-text, 20%);
+  }
+}

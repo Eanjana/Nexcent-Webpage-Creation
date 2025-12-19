@@ -1,0 +1,62 @@
+.hero-customers{
+    padding: 4rem 5rem;
+    background-color: $bg-nav;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &__contents{
+        display: flex;
+        gap: 4rem;
+        max-width: 1165px;
+        align-items: center;
+    }
+    &__contents-image{
+        @include hover-lift;
+    }
+    &__contents-text{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        &--para{
+            font-weight: 500;
+            color: $hero-text-para;
+            line-height: $space-lg;
+        }
+        &--name{
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 28px;
+            color: $primary-text;
+        }
+        &--status{
+            line-height: 10px;
+            color: $L_Grey;
+        }
+    }
+    &__contents-text-icons{
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        margin-top: 15px;
+
+        &--btn{
+            padding: 8px;
+            gap: 8px;
+            width: 230px;
+            height: 44px;
+            margin-top: 0.12rem;
+            border: none;
+            background-color: $bg-nav;
+            font-weight: 600;
+            font-size: 20px;
+            color: $primary-text;
+            @include hover-lift;
+        }
+    }
+    &__contents-text-icons-icon{
+        @include hover-lift;
+    }
+    
+}

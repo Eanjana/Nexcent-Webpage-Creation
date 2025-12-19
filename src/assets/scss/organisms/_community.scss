@@ -1,0 +1,45 @@
+.hero-community {
+  padding: 4rem 5rem 0rem 5rem;
+  @include content-center;
+  &__text {
+    &--head {
+      @extend .hero-client__text--head;
+      width: 542px;
+      height: 88px;
+    }
+    &--para {
+      @extend .hero-client__text--para;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: 299px 299px 299px;
+    grid-template-rows: 260px;
+    margin-top: 4rem;
+    position: relative;
+    gap: 5rem;
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: $space-sm;
+    box-shadow: 0px 2px 4px 0px rgba(171, 190, 209, 0.2);
+    @include hover-lift;
+
+    &--head {
+      font-weight: 700;
+      font-size: 28px;
+      color: $hero-D_Gray;
+      width: 200px;
+      line-height: 35px;
+    }
+    &--para {
+      color: $hero-text-para;
+      line-height: 20px;
+      font-size: 14px;
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.hero-demo{
+    padding: 4rem 5rem;
+    background-color: $bg-nav;
+
+    &__contents{
+        @include flex;
+        flex-direction: column;
+
+        &--head{
+            font-size: $space-xxl;
+            font-weight: 600;
+            line-height: 76px;
+            color: $neutral_black;
+            max-width: 800px;
+            text-align: center;
+        }
+        &--btn{
+            @include button;
+            width: 178px;
+            margin-top: 2rem;
+            @include hover-lift;
+            @include hover-themeChange;
+        }
+    }
+}

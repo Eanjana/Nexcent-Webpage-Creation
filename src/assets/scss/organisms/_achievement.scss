@@ -1,0 +1,60 @@
+.hero-achievements{
+    padding: 4rem 5rem;
+    background-color: $bg-nav;
+
+    &__contents{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1440px;
+        gap: 4rem;
+    }
+    &__contents-text{
+        max-width: 540px;
+        margin-left: 5rem;
+
+        &--para{
+            color: $text-link;
+            line-height: 24px;
+        }
+    }
+    &__contents-text-head{
+        font-size: 36px;
+        font-weight: 600;
+        line-height: 44px;
+
+        &--head1{
+            color: $hero-D_Gray;
+        }
+        &--head2{
+            color: $primary-text;
+        }
+    }
+    &__contents-status{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        margin-right: 5rem;
+    }
+    &__contents-status-card{
+        display: flex;
+        gap: 1rem;
+        @include hover-lift;
+        
+    }
+    &__contents-status-card-info{
+        display: flex;
+        flex-direction: column;
+
+        &--number{
+            font-weight: 700;
+            font-size: 28px;
+            line-height: 36px;
+            color: $hero-D_Gray;
+        }
+        &--label{
+            line-height: 24px;
+            color: $hero-text-para;
+        }
+    }
+}

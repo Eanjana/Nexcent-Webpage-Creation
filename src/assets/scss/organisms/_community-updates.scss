@@ -1,0 +1,68 @@
+.hero-community-updates {
+  padding: 4rem 5rem;
+  @include content-center;
+
+  &__text {
+    &--head {
+      font-weight: 600;
+      font-size: 36px;
+      line-height: 44px;
+      color: $hero-D_Gray;
+    }
+    &--para {
+      max-width: 650px;
+      color: $hero-text-para;
+    }
+  }
+  
+  &__images{
+    display: grid;
+    grid-template-columns: 368px 368px 368px ;
+    grid-template-rows:366px;
+    gap: 2rem;
+    position: relative;
+  }
+  &__images-cards-image{
+    max-width: 368px;
+    max-height: 286px;
+    @include hover-lift;
+  }
+  &__images-cards-description{
+    background-color: $bg-nav;
+    max-width: 317px;
+    height: 176px;
+    border-radius: $space-sm;
+    padding: 16px;
+    position: absolute;
+    top: 12rem;
+    margin-left: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 8px 16px 0px rgba(171, 190, 209, 0.4);
+    @include hover-lift;
+
+    &--para{
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 28px;
+        color: $hero-text-para;
+        width: 280px;
+        height: 84px;
+    }
+    &--btn{
+        width: 285px;
+        height: 44px;
+        padding: 8px;
+        border: none;
+        background-color: $bg-nav;
+        color: $primary-text;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 28px;
+        @include hover-lift;
+    }
+  }
+}

@@ -1,0 +1,40 @@
+.hero-unlock {
+    padding: 4rem 5rem;
+    @include flex;
+  &__contents {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    max-width: 1500px;
+    padding: 0 90px;
+
+
+    &__contents-text{
+        width: 661px;
+        margin-right: 5rem;
+    }
+    &-text--head {
+      color: $hero-text-head;
+      font-weight: 600;
+      font-size: 36px;
+      line-height: 50px;
+      max-width:500px;
+    }
+    &-text--para {
+      font-size: 14px;
+      color: $hero-text-para;
+      line-height: 22px;
+      margin-bottom: 35px;
+      max-width: 601px;
+      max-height: 120px;
+    }
+  }
+}
+
+.hero-unlock__contents-text--btn{
+    @include button;
+    width: 151px;
+    @include hover-lift;
+    @include hover-themeChange;
+}
