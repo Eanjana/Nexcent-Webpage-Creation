@@ -1,62 +1,116 @@
-.hero-customers{
-    padding: 4rem 5rem;
-    background-color: $bg-nav;
+.hero-customers {
+  padding: 4rem 5rem;
+  background-color: $bg-nav;
+  @include flex;
+
+  @include mobile {
+    padding: 2rem 1.5rem;
+  }
+
+  @include tablet{
+    padding: 3rem 2rem;
+  }
+
+  &__contents {
     display: flex;
-    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4rem;
+    max-width: 1165px;
     align-items: center;
 
-    &__contents{
-        display: flex;
-        gap: 4rem;
-        max-width: 1165px;
-        align-items: center;
-    }
-    &__contents-image{
-        @include hover-lift;
-    }
-    &__contents-text{
-        display: flex;
+    @include  mobile{
         flex-direction: column;
-        justify-content: center;
+        text-align: center;
+        gap: 2rem;
+        
+    }
 
-        &--para{
-            font-weight: 500;
-            color: $hero-text-para;
-            line-height: $space-lg;
-        }
-        &--name{
-            font-weight: 600;
-            font-size: 20px;
-            line-height: 28px;
-            color: $primary-text;
-        }
-        &--status{
-            line-height: 10px;
-            color: $L_Grey;
-        }
+    @include  tablet{
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
     }
-    &__contents-text-icons{
-        display: flex;
-        align-items: center;
-        gap: 3rem;
-        margin-top: 15px;
 
-        &--btn{
-            padding: 8px;
-            gap: 8px;
-            width: 230px;
-            height: 44px;
-            margin-top: 0.12rem;
-            border: none;
-            background-color: $bg-nav;
-            font-weight: 600;
-            font-size: 20px;
-            color: $primary-text;
-            @include hover-lift;
-        }
-    }
-    &__contents-text-icons-icon{
-        @include hover-lift;
-    }
     
+  }
+  &__contents-image {
+    @include hover-lift;
+
+    @include mobile{
+        img{
+            max-width:100%;
+            height: auto;
+        }
+    }
+    @include tablet{
+        img{
+            max-width:100%;
+            height: auto;
+        }
+    }
+  }
+  &__contents-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    @include mobile{
+        align-items: center;
+    }
+
+    @include tablet{
+        align-items: center;
+    }
+
+    &--para {
+      font-weight: 500;
+      color: $hero-text-para;
+      line-height: $space-lg;
+    }
+    &--name {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 28px;
+      color: $primary-text;
+    }
+    &--status {
+      line-height: 10px;
+      color: $L_Grey;
+    }
+  }
+  &__contents-text-icons {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 15px;
+
+    @include mobile{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    @include tablet{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    &--btn {
+      padding: 8px;
+      gap: 8px;
+      width: 230px;
+      height: 44px;
+      margin-top: 0.12rem;
+      border: none;
+      background-color: $bg-nav;
+      font-weight: 600;
+      font-size: 20px;
+      color: $primary-text;
+      @include hover-lift;
+    }
+  }
+  &__contents-text-icons-icon {
+    @include hover-lift;
+  }
 }

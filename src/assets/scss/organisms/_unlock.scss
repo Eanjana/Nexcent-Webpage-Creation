@@ -42,4 +42,8 @@
     width: 151px;
     @include hover-lift;
     @include hover-themeChange;
+
+    @include mobile{
+      margin-top: 3rem;
+    }
 }
