@@ -2,13 +2,23 @@
   padding: 4rem 5rem 0rem 5rem;
   @include content-center;
   &__text {
+
     &--head {
       @extend .hero-client__text--head;
       width: 542px;
       height: 88px;
+
+      @include mobile{
+      font-size: 30px;
+      max-width: 450px;
+      }
     }
     &--para {
       @extend .hero-client__text--para;
+
+      @include mobile{
+        font-size: 14px;
+      }
     }
   }
 
@@ -19,6 +29,14 @@
     margin-top: 4rem;
     position: relative;
     gap: 5rem;
+
+    @include tablet{
+      grid-template-columns: 299px;
+    }
+    @include mobile{
+      grid-template-columns: 299px;
+    }
+
   }
   &__card {
     display: flex;
