@@ -1,12 +1,9 @@
 .hero-client{
     padding: 4rem 5rem;
     @include content-center;
-
+    
     &__text{
         margin-bottom: 2rem;
-        width: 1110px;
-        height: 76px;
-
         &--head{
             font-weight: 600;
             font-size: 36px;
@@ -21,7 +18,7 @@
     &__icons{
       height: 98px;
       @include flex;
-      gap: 10rem;
+      gap: 8rem;
 
       @include tablet {
         gap: 3rem;

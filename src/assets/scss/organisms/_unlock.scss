@@ -3,11 +3,16 @@
     @include flex;
   &__contents {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 10rem;
     max-width: 1500px;
     padding: 0 90px;
+
+    @include tablet{
+      display: block;
+    }
 
 
     &__contents-text{
