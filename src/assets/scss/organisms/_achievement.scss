@@ -8,10 +8,28 @@
         justify-content: space-between;
         max-width: 1440px;
         gap: 4rem;
+
+        @include mobile{
+            display: block;
+        }
+
+        @include tablet{
+            display: block;
+        }
     }
     &__contents-text{
         max-width: 540px;
         margin-left: 5rem;
+
+        @include mobile{
+            margin-bottom: 3rem;
+            margin-left: 0rem;
+        }
+
+        @include tablet{
+            margin-bottom: 3rem;
+            margin-left: 0rem;
+        }
 
         &--para{
             color: $text-link;
