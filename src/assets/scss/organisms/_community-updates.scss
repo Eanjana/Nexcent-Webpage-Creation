@@ -2,6 +2,14 @@
   padding: 4rem 5rem;
   @include content-center;
 
+  @include tablet{
+    padding: 3rem 2rem;
+  }
+
+   @include mobile {
+    padding: 2rem 1.5rem;
+  }
+
   &__text {
     &--head {
       font-weight: 600;
@@ -20,7 +28,22 @@
     grid-template-columns: 368px 368px 368px ;
     grid-template-rows:366px;
     gap: 2rem;
+
+    @include tablet{
+      grid-template-columns: 1fr;
+    }
+    @include mobile{
+      grid-template-columns: 1fr;
+    }
+  }
+  &__images-cards{
     position: relative;
+    display: flex;
+    justify-content: center;
+
+    @include tablet{
+      margin-bottom: 5rem;
+    }
   }
   &__images-cards-image{
     max-width: 368px;
@@ -35,7 +58,7 @@
     padding: 16px;
     position: absolute;
     top: 12rem;
-    margin-left: 25px;
+    margin-left: 5px;
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
