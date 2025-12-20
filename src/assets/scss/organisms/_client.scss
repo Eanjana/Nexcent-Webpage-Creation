@@ -22,6 +22,15 @@
       height: 98px;
       @include flex;
       gap: 10rem;
+
+      @include tablet {
+        gap: 3rem;
+      }
+
+      @include mobile{
+        gap: 0.5rem;
+        margin-top: -2rem;
+      }
     }
     &__icons-icon{
         @include hover-lift;
